@@ -8,5 +8,5 @@ wonderart-crm wiki!
 
 ## References
 
-* [[사용 API]]
+* [[API]]
 * [[Troubleshooting]]
