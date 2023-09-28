@@ -43,6 +43,21 @@ remove | 파일을 삭제만 한 경우
 </body>
 </html>
 
+<br />
+
+## Issue Template
+Issue 생성 시 작업할 내용에 맞는 서식 사용하기
+
+* **기능 개발** : [✅FEATURE](https://github.com/GiSeok-Hong/wonderart-crm/blob/main/.github/ISSUE_TEMPLATE/%E2%9C%85feature.md)
+* **버그** : [🐞BUG](https://github.com/GiSeok-Hong/wonderart-crm/blob/main/.github/ISSUE_TEMPLATE/%F0%9F%90%9Ebug.md)
+
+<br />
+
+## Pull Request Template
+PR 생성 시 작업 내용 작성 및 체크리스트 확인하기
+* [&#128221; Pull Request Template](https://github.com/GiSeok-Hong/wonderart-crm/blob/main/.github/PULL_REQUEST_TEMPLATE.md)
+
+<br />
 
 ## Reference
-[[Git] 좋은 commit message 작성법](https://jane-aeiou.tistory.com/93)
+* [[Git] 좋은 commit message 작성법](https://jane-aeiou.tistory.com/93)
