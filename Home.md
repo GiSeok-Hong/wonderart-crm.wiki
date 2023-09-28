@@ -1,1 +1,1 @@
-Welcome to the wonderart-crm wiki!
+wonderart-crm wiki!
