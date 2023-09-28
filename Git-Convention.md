@@ -1,7 +1,8 @@
 ## Branch Naming
 
-* 브랜치명 : `<작업종류>/<작업자>-#<이슈번호>`
-  * ex: `feature/GiSeok-Hong-#11`
+브랜치명 : `<작업종류>/<작업자>-#<이슈번호>`
+
+예시: `feature/GiSeok-Hong-#11`
 
 <br />
 
