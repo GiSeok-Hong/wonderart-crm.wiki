@@ -1,4 +1,11 @@
-## Commit Message 작성법
+## Branch Naming
+
+* 브랜치명 : `<작업종류>/<작업자>-#<이슈번호>`
+  * ex: `feature/GiSeok-Hong-#11`
+
+<br />
+
+## Commit Convention
 
 **기본 규칙**
 * 제목과 본문을 빈 행으로 구분
