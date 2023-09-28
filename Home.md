@@ -3,10 +3,10 @@ wonderart-crm wiki!
 ## Documentation
 
 * [[Getting started]]
-* [[Manual|A tour of Opa]]
+* [[Manual]]
 * [[Directory layout]]
 
 ## References
 
-* [API]
+* [[사용 API]]
 * [[Troubleshooting]]
