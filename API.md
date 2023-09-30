@@ -9,7 +9,7 @@
 ## login
 Method | 요청 URL | Descriptions
 -- | -- | -- 
-POST | /api/login | 로그인
+POST | /api/login | [로그인](https://github.com/GiSeok-Hong/wonderart-crm/wiki/API#%EB%A1%9C%EA%B7%B8%EC%9D%B8)
 
 <br />
 
