@@ -4,7 +4,7 @@
 
 로그인 | 선생님 | 학생 | 시간표
 -- | -- | -- | --
-[login] | teacher | student | schedule
+[login](https://github.com/GiSeok-Hong/wonderart-crm/wiki/API#login) | teacher | student | schedule
 
   </body>
 </html>
