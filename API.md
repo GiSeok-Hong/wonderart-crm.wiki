@@ -69,7 +69,7 @@ password | String | 필수 | 유저(선생님)의 비밀번호입니다.
 -- | -- | -- | --
 user | Object | 필수 | 유저(선생님)의 상세정보
 
-[⬆ 맨 위로](https://github.com/GiSeok-Hong/wonderart-crm/wiki/API)
+[⬆ 맨 위로](https://github.com/GiSeok-Hong/wonderart-crm/wiki/API#api)
 
 
 
